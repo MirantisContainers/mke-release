@@ -1,12 +1,12 @@
 [
   {
-    "mkeReleaseVersion": "v4.2.3-rc.2",
+    "mkeReleaseVersion": "v4.2.3-rc.3",
     "k0rdentVersion": "1.10.0-mke.1",
-    "mkeOperatorImageVersion": "v1.11.3",
-    "mkeOperatorChartVersion": "3.20.13",
-    "k0sVersion": "v1.35.10+k0s.1",
+    "mkeOperatorImageVersion": "v1.11.4",
+    "mkeOperatorChartVersion": "3.20.16",
+    "k0sVersion": "v1.35.11+k0s.0",
     "isLatest": false,
-    "minimumMkectlVersion": "v4.2.3-rc.2",
+    "minimumMkectlVersion": "v4.2.3-rc.3",
     "network": {
       "calico": {
         "oss": {
